@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #1a1a2e;
+  color: #eee;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+.container {
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 1rem;
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #f8b1bd;
+}
+
+.game-area {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+#gameCanvas {
+  display: block;
+  background: #16213e;
+  border: 3px solid #0f3460;
+  border-radius: 4px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  min-width: 140px;
+}
+
+.score-box {
+  background: #16213e;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  border: 2px solid #0f3460;
+  font-size: 1rem;
+}
+
+.score-box div + div {
+  margin-top: 0.25rem;
+}
+
+#score, #highScore {
+  font-weight: 700;
+  color: #e94560;
+}
+
+.next-box {
+  background: #16213e;
+  padding: 0.5rem;
+  border-radius: 8px;
+  border: 2px solid #0f3460;
+}
+
+.next-box div:first-child {
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+#nextCanvas {
+  display: block;
+  background: #0f3460;
+  border-radius: 4px;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.controls button {
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.controls button:active {
+  transform: scale(0.98);
+}
+
+#startBtn {
+  background: #ff9aaa;
+  color: #fff;
+}
+
+#startBtn:hover:not(:disabled) {
+  background: #ff6b6b;
+}
+
+#pauseBtn {
+  background: #0f3460;
+  color: #eee;
+}
+
+#pauseBtn:hover:not(:disabled) {
+  background: #1a4a7a;
+}
+
+#pauseBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.hint {
+  font-size: 0.75rem;
+  color: #888;
+  max-width: 140px;
+  line-height: 1.4;
+}

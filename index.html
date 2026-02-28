@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>俄罗斯方块</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>俄罗斯方块</h1>
+    <div class="game-area">
+      <canvas id="gameCanvas" width="300" height="600"></canvas>
+      <aside class="sidebar">
+        <div class="score-box">
+          <div>分数 <span id="score">0</span></div>
+          <div>最高 <span id="highScore">0</span></div>
+        </div>
+        <div class="next-box">
+          <div>下一个</div>
+          <canvas id="nextCanvas" width="120" height="120"></canvas>
+        </div>
+        <div class="controls">
+          <button id="startBtn">开始游戏</button>
+          <button id="pauseBtn" disabled>暂停</button>
+        </div>
+        <p class="hint">← → 移动 · ↑ 旋转 · ↓ 加速 · 空格 落底 · P 暂停</p>
+      </aside>
+    </div>
+  </div>
+  <script src="audio.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
